@@ -1,37 +1,176 @@
-<h1 align="center">Hi 👋, I'm Poulami Gorain</h1>
-<h3 align="center">Exploring the World of AI, Technology & Software Development</h3>
+ <div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=poulami88&label=Profile%20views&color=0e75b6&style=flat" alt="poulami88" /> </p>
+# 👋 Hi, I'm Poulami Gorain
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=poulami88" alt="poulami88" /></a> </p>
+### 💻 Software Developer | AI Enthusiast | Full-Stack Developer
 
-- 🔭 I’m currently working on [AI-Agentic-Dashboard](https://github.com/poulami88/ai-agentic-dashboard)
+**Building intelligent applications, exploring AI, and turning ideas into real-world solutions.**
 
-- 🌱 I’m currently learning **Freelancing**
-
-- 👯 I’m looking to collaborate on [AI-Agentic-Dashboard](https://github.com/poulami88/ai-agentic-dashboard)
-
-- 🤝 I’m looking for help with [Shortlinks](https://github.com/poulami88/shortlinks)
-
-- 💬 Ask me about **Software Development & AI**
-
-- 📫 How to reach me **gorainpoulami@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1pFIQiUYKZQkj0bNq8t9TmkL5HmN9bVwb/view?usp=sharing](https://drive.google.com/file/d/1pFIQiUYKZQkj0bNq8t9TmkL5HmN9bVwb/view?usp=sharing)
-
-- ⚡ Fun fact **Girl with Big Dreams**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/poulami-gorain-68791a356" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="poulami-gorain-68791a356" height="30" width="40" /></a>
+<p>
+  <a href="https://github.com/poulami88">
+    <img src="https://img.shields.io/badge/GitHub-poulami88-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/poulami-gorain-68791a356">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:gorainpoulami@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<img src="https://komarev.com/ghpvc/?username=poulami88&label=Profile%20Views&color=0e75b6&style=flat-square" />
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=poulami88&show_icons=true&locale=en&layout=compact" alt="poulami88" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=poulami88&show_icons=true&locale=en" alt="poulami88" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=poulami88&" alt="poulami88" /></p>
+## 🚀 About Me
 
+- 🎓 B.Tech student in Electronics and Communication Engineering.
+- 💻 Interested in Software Development, Backend Engineering and AI.
+- 🤖 Exploring AI agents, LLM integrations and intelligent applications.
+- 🌱 Continuously learning and building practical projects.
+- 🔭 Currently exploring AI-powered development and full-stack applications.
+- 💬 Ask me about Java, Spring Boot, React, Next.js, SQL and AI tools.
+- 📫 Reach me at: **gorainpoulami@gmail.com**
+- 📄 [View My Resume](https://drive.google.com/file/d/1pFIQiUYKZQkj0bNq8t9TmkL5HmN9bVwb/view?usp=sharing)
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css" />
+</p>
+
+### Frameworks & Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring,react,nextjs,tailwind" />
+</p>
+
+### Databases & Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,supabase,prisma" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,vercel" />
+</p>
+
+### AI & Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel%20AI%20SDK-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</p>
+
+---
+
+## 🌟 Featured Projects
+
+### 1. 🤖 AI Agentic Dashboard
+
+<a href="https://github.com/poulami88/ai-agentic-dashboard">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=poulami88&repo=ai-agentic-dashboard&theme=tokyonight" />
+</a>
+
+An AI-powered dashboard concept that brings connected applications, business information, tasks and agent activity into one unified interface.
+
+**Technologies:** Next.js, React, PostgreSQL, Drizzle ORM, Better Auth, AI integrations.
+
+### 2. 🔗 ShortLinks – URL Shortener
+
+<a href="https://github.com/poulami88/shortlinks">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=poulami88&repo=shortlinks&theme=tokyonight" />
+</a>
+
+A full-stack URL shortener application with URL redirection, input validation and click tracking.
+
+**Technologies:** Java, Spring Boot, React, SQL, REST APIs, Docker, Render, Netlify.
+
+### 3. 🧠 TaskPilot Agent
+
+<a href="https://github.com/poulami88/taskpilot-agent">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=poulami88&repo=taskpilot-agent&theme=tokyonight" />
+</a>
+
+A Spring Boot AI agent application that uses tools through the Claude API, with unit tests.
+
+**Technologies:** Java, Spring Boot, Claude API.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=poulami88&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=poulami88&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+### ⭐ Contribution Streak
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=poulami88&theme=tokyonight&hide_border=true" />
+
+</div>
+
+### 📈 Contribution & Commit Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=poulami88&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<a href="https://github.com/poulami88?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://github.com/poulami88?tab=stars">
+<img src="https://img.shields.io/badge/Explore%20Stars-FFD700?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaborating on meaningful projects and exploring new technologies.
+
+<p align="center">
+<a href="https://github.com/poulami88">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://linkedin.com/in/poulami-gorain-68791a356">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:gorainpoulami@gmail.com">
+<img src="https://img.shields.io/badge/Email-Me-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+</p>
+
+<div align="center">
+
+### ✨ "Dream big. Build consistently. Keep learning."
+
+**Thanks for visiting my profile! 💙**
+
+</div>
